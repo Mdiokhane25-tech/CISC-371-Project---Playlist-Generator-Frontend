@@ -48,6 +48,13 @@ flask run
 - **Modern UI**: Dark theme with smooth animations and rounded corners
 - **Backend Ready**: backend API integrated
 
+- ## My contribution
+Team project for CISC 371 at Mercy University. I served as the team's system administrator:
+- Set up and maintained the development environment and Python dependencies (requirements.txt, CustomTkinter)
+- Managed the GitHub repository, branches and team access so everyone could contribute
+- Tested installs and app runs on team machines and documented the setup steps in this README
+- Troubleshot environment and installation issues for teammates
+
 
 
 ## Resources
